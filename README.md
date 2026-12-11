@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Anagha
 
-<!--
-**anagha28suresh-bot/anagha28suresh-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical full-stack web applications with Angular, ASP.NET Core, and PostgreSQL.
 
-Here are some ideas to get you started:
+## Current project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Real-time chat app** — a single-room chat MVP with live messaging through SignalR and message history persisted with EF Core and PostgreSQL.
+
+The project repository will be linked here once it is published.
+
+## Technologies
+
+- **Frontend:** Angular, TypeScript
+- **Backend:** ASP.NET Core, C#
+- **Real-time:** SignalR
+- **Database:** PostgreSQL, Entity Framework Core
